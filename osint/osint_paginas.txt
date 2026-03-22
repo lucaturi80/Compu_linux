@@ -1,0 +1,41 @@
+osint
+
+google hacking:
+   
+   sitios con comandos:
+     
+     https://www.exploit-db.com/google-hacking-database
+     
+     https://gist.github.com/sundowndev/283efaddbcf896ab405488330d1bbc06
+     
+     https://github.com/cipher387/Advanced-search-operators-list?tab=readme-ov-file #muestra comandos de varios sitios ademas de buscadores
+     
+     https://ahrefs.com/blog/google-advanced-search-operators/
+     
+busqueda por imagenes:
+   https://www.google.com/?olud&zx=1761152608476&no_sw_cr=1  google lentz
+   
+   https://pimeyes.com/es 
+   
+   buscando "reverse image search tool" aparecen muchas
+   
+mails:
+   
+   https://epieos.com/ pones un mail y te muestra redes sociales relacionadas al mail o paginas relacionadas con el mail
+   
+otras:
+    https://www.social-searcher.com/ pones un nombre de usuario y te devuelve redes sociales realcionadas con este nombre de usuario
+    
+    https://whatsapp.checkleaked.cc pones numero de telefono y te muestra informacion de watsapp
+    
+    
+general:
+    https://osintframework.com/ recopilacion de paginas de osint ordenadas por categoria
+    
+    https://inteltechniques.com/tools/ recopilacion de herramientas de busqueda, podes buscar palabras en varias paginas a la vez 
+   
+   
+   
+   
+   
+   
